@@ -1,5 +1,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
 
+<!-- The homepage is always dark (3D scene), so force dark mode here
+     without saving it, and hide the theme toggle on this page only -->
+<script>document.documentElement.setAttribute('data-theme', 'dark');</script>
+<style>#theme-toggler { display: none !important; }</style>
+
 <!-- 3D background canvas -->
 <canvas id="bg-canvas" style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;cursor:none;"></canvas>
 

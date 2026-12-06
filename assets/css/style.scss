@@ -22,6 +22,17 @@ body { font-family: "Inter", sans-serif; font-size: 15px; }
   border-color: #ffffff !important;
 }
 
+/* Light mode: dark label and border so they stay visible */
+[data-theme="light"] .card-internship-label {
+  color: #1a1a1a;
+}
+[data-theme="light"] .card-internship {
+  border-color: rgba(0, 0, 0, 0.75) !important;
+}
+[data-theme="light"] .card-internship:hover {
+  border-color: #000000 !important;
+}
+
 .markdown-body h1 { font-size: 1.8rem; }
 .markdown-body h2 { font-size: 1.4rem; }
 .markdown-body h3 { font-size: 1.15rem; }

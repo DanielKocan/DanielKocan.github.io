@@ -84,29 +84,17 @@
   }
 }
 
-/* Brighter nav links - keep existing style, just more visible */
+/* Dark mode: bright white navbar text and icons */
+[data-theme="dark"] .navbar-themed .nav-item.nav-link,
+[data-theme="dark"] .navbar-themed .nav-item.nav-link:hover,
+[data-theme="dark"] .navbar-themed .nav-item.nav-link.active,
+[data-theme="dark"] .social-icon i,
+[data-theme="dark"] .navbar-brand h5 {
+  color: #ffffff !important;
+}
+
 .navbar-themed .nav-item.nav-link {
-  color: rgba(255, 255, 255, 1) !important;
   font-weight: 500;
-}
-
-.navbar-themed .nav-item.nav-link:hover,
-.navbar-themed .nav-item.nav-link.active {
-  color: #ffffff !important;
-}
-
-/* Brighter social icons */
-.social-icon i {
-  color: rgba(255, 255, 255, 1) !important;
-}
-
-.social-icon:hover i {
-  color: #ffffff !important;
-}
-
-/* Brighter brand name */
-.navbar-brand h5 {
-  color: rgba(255, 255, 255, 1) !important;
 }
 
 /* Bigger nav links */
