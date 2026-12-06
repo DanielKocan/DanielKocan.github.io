@@ -2,7 +2,7 @@
 name: NPC AI & Performance Programming - Sunbeat City
 tools: [Unreal Engine, Team Project, C++, AI, SCRUM]
 image: /assets/projects/SunbeatCity/SunbeatCityGif.gif
-order: 2
+order: 3
 description: Designed and implemented the NPC crowd AI system and led performance optimization using GPU tracing and NVIDIA Nsight. Built in UE5 over 6 weeks with a multidisciplinary team.
 ---
 
