@@ -49,17 +49,22 @@
     {% for project in featured %}
 
     <div class="col-lg-4 col-md-6 mb-4 wow animated fadeInUp" data-wow-delay="{{ forloop.index | times: 0.1 | plus: 0.1 }}s">
-      <a href="{{ project.url | relative_url }}" class="featured-card card text-themed h-100">
+     <a href="{{ project.url | relative_url }}" class="featured-card card text-themed h-100{% if project.internship %} card-internship{% endif %}">
         {% if project.image %}
         <img src="{{ project.image }}" class="card-img-top" alt="{{ project.name }}" style="object-fit:cover;height:180px;">
         {% endif %}
         <div class="card-body">
+          {% if project.internship %}
+          <p class="card-internship-label mb-1">Internship</p>
+          {% endif %}
           <h5 class="card-title featured-card-title">{{ project.name }}</h5>
           <p class="card-text text-muted">{{ project.description }}</p>
           <p class="mt-2">
             {% for tool in project.tools %}
               {%- assign tool_lower = tool | downcase -%}
-              {%- if tool_lower contains "team" -%}
+              {%- if tool_lower contains "intern" -%}
+                {%- assign badge_color = "badge-internship" -%}
+              {%- elsif tool_lower contains "team" -%}
                 {%- assign badge_color = "badge-team" -%}
               {%- elsif tool_lower contains "c++" -%}
                 {%- assign badge_color = "badge-cpp" -%}
@@ -635,5 +640,6 @@ window.addEventListener('resize', () => {
 .badge-scrum      { background-color: #06b6d4 !important; color: white !important; border: 2px solid #1a1a1a !important; }
 .badge-2d         { background-color: #14b8a6 !important; color: white !important; border: 2px solid #1a1a1a !important; }
 .badge-3d         { background-color: #0891b2 !important; color: white !important; border: 2px solid #1a1a1a !important; }
+.badge-internship { background-color: #ffffff !important; color: #0b1220 !important; border: 2px solid #1a1a1a !important; }
 .badge-default    { background-color: transparent !important; color: #4a9eff !important; border: 2px solid #4a9eff !important; }
 </style>
